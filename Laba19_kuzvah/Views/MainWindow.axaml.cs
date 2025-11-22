@@ -11,7 +11,8 @@ public partial class MainWindow : Window
     {
         InitializeComponent();
     }
-    private void Button_OnClick(object? sender, RoutedEventArgs e)
+
+    private void Button_Click(object? sender, RoutedEventArgs e)
     {
         Debug.WriteLine("Click");
     }

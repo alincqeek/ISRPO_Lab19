@@ -29,13 +29,13 @@
 				
 				
 				<Label Name="Celcius" Grid.Row="0" Grid.Column="1"
-					   Margin="0 5" Text="0">Celsius</Label>
+					  Margin="0 5" Content="0"></Label>
 				
-				<TextBot Grid.Row="0" Grid.Column="1"/>
+				<TextBox Grid.Row="0" Grid.Column="1"/>
 				<Label Grid.Row="1" Grid.Column="0">Fahrenheit</Label>
 				<TextBox Grid.Row="1" Grid.Column="1"/>
 				<Button Grid.Row="2" Grid.Column="1"
-						Click="button_OnClick">Calculate</Button>
+						Click="Button_Click">Calculate</Button>
 			</Grid>
 		</StackPanel>
 </Window>
