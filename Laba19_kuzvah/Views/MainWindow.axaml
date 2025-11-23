@@ -28,12 +28,10 @@
 				  RowDefinitions="Auto,Auto,Auto">
 				
 				
-				<Label Name="Celcius" Grid.Row="0" Grid.Column="1"
-					  Margin="0 5" Content="0"></Label>
-				
-				<TextBox Grid.Row="0" Grid.Column="1"/>
+				<Label Grid.Row="0" Grid.Column="0">Celsius</Label>
+    <TextBox Name="Celsius" Grid.Row="0" Grid.Column="1" Margin="0 5" Text="0"/>
 				<Label Grid.Row="1" Grid.Column="0">Fahrenheit</Label>
-				<TextBox Grid.Row="1" Grid.Column="1"/>
+				<TextBox Name="Fahrenheit" Grid.Row="1" Grid.Column="1" Margin="0 5" Text="0"/>
 				<Button Grid.Row="2" Grid.Column="1"
 						Click="Button_Click">Calculate</Button>
 			</Grid>
